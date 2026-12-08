@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>文章目錄｜USANA侯師姐團隊</title>
+<style>
+  :root{
+    --bg:#faf9f6; --card:#ffffff; --ink:#1f2a3d; --muted:#667085;
+    --navy:#0f2c59; --navy-soft:#e8eef8; --amber:#d97706; --green:#059669; --green-soft:#e6f6f0;
+    --line:#e6e4de; --radius:16px; --shadow:0 2px 10px rgba(15,44,89,.06);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.8;font-size:17px}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  header{background:var(--card);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;height:64px}
+  .logo{font-weight:700;font-size:19px;color:var(--navy)}
+
+  .hero{padding:48px 0 8px}
+  h1{font-size:30px;line-height:1.4;color:var(--navy)}
+  .sub{color:var(--muted);font-size:15px;margin-top:8px}
+
+  .list{list-style:none;margin:28px 0 0}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+        padding:24px 26px;box-shadow:var(--shadow)}
+  .item+.item{margin-top:16px}
+  .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+  .no{background:var(--navy);color:#fff;font-weight:700;padding:2px 10px;border-radius:8px}
+  .tag{background:var(--navy-soft);color:var(--navy);font-weight:700;padding:2px 10px;border-radius:99px}
+  .tag.open{background:var(--green-soft);color:var(--green)}
+  h2{font-size:20px;line-height:1.5;margin:10px 0 6px;color:var(--navy)}
+  .desc{font-size:15.5px;color:#4a5568;line-height:1.75}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  .btn{font:inherit;font-size:15px;font-weight:700;line-height:1.5;padding:9px 20px;border-radius:99px;
+       text-decoration:none;cursor:pointer;border:1.5px solid var(--navy);transition:transform .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+  .btn.go{background:var(--navy);color:#fff}
+  .btn.copy{background:#fff;color:var(--navy)}
+  .btn.copy.done{border-color:var(--green);color:var(--green)}
+
+  footer{margin-top:56px;padding:28px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);text-align:center}
+  footer p+p{margin-top:6px}
+
+  @media (max-width:640px){
+    body{font-size:16.5px}
+    h1{font-size:25px}
+    h2{font-size:18.5px}
+    .item{padding:20px}
+    .btn{flex:1;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <span class="logo">USANA侯師姐團隊</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <h1>你不能不知的 USANA 小知識</h1>
+    <p class="sub">文章目錄・最新的排在最上面</p>
+  </div>
+
+  <!-- 新增文章：複製一個 <li class="item">…</li>，貼在最上面，改編號、日期、標題、說明與兩個連結 -->
+  <ul class="list">
+
+    <li class="item">
+      <div class="top"><span class="no">第 2 篇</span><span>2026 年 12 月</span><span class="tag">僅限持有連結者</span></div>
+      <h2>運動員用職業生涯背書的選擇：你吃進去的營養，真的安全嗎？</h2>
+      <p class="desc">在禁藥檢測零容忍的賽場上，營養品標示與內容不符的代價有多大？看 USANA 的親筆簽名效能保證與 NSF 運動認證。</p>
+      <div class="actions">
+        <a class="btn go" href="../share-202612-3np9z/">閱讀文章</a>
+        <button class="btn copy" type="button" data-href="../share-202612-3np9z/">複製連結</button>
+      </div>
+    </li>
+
+    <li class="item">
+      <div class="top"><span class="no">第 1 篇</span><span>2026 年 12 月 1 日</span><span class="tag">僅限持有連結者</span></div>
+      <h2>便宜不一定划算：網購保健品之前，你該知道的事</h2>
+      <p class="desc">網購平台上的 USANA 比較便宜？包裝一樣、錠片也一樣，魔鬼卻藏在細節中。看真貨與假貨開封三個月後的差別。</p>
+      <div class="actions">
+        <a class="btn go" href="../share-202612-esh2r/">閱讀文章</a>
+        <button class="btn copy" type="button" data-href="../share-202612-esh2r/">複製連結</button>
+      </div>
+    </li>
+
+  </ul>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>本網站由 USANA侯師姐團隊 經營，並非 USANA 官方網站。</p>
+    <p>© 2026 USANA侯師姐團隊</p>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.btn.copy').forEach(function(b){
+    b.addEventListener('click', function(){
+      var url = new URL(b.dataset.href, location.href).href;
+      var ok = function(){
+        b.textContent = '已複製 ✓'; b.classList.add('done');
+        setTimeout(function(){ b.textContent = '複製連結'; b.classList.remove('done'); }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(ok, function(){ prompt('請複製這個連結：', url); });
+      } else { prompt('請複製這個連結：', url); }
+    });
+  });
+</script>
+
+</body>
+</html>
